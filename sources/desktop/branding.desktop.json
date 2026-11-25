@@ -1,0 +1,8 @@
+{
+  "app_name": "Probe Marker Q7W1",
+  "slug": "probe-marker-q7w1",
+  "panel_url": "https://panel.probe-q7w1.example.com",
+  "remote_config_url": "https://buildapp.htd892.com/remote-config/probe-marker-q7w1.json",
+  "logo_filename": "probe-marker-q7w1.png",
+  "note": "Đây là file metadata của bản sao, được dashboard tạo ra để theo dõi branding."
+}
